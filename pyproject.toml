@@ -1,0 +1,17 @@
+[project]
+name = "esm-rs-python-tools"
+version = "0.1.0"
+description = "Python-side benchmark and reference tooling for the esm-rs repository."
+requires-python = ">=3.11,<3.13"
+dependencies = []
+
+[dependency-groups]
+bench = [
+  "esm",
+  "safetensors",
+  "torch",
+  "transformers",
+]
+
+[tool.uv]
+package = false
